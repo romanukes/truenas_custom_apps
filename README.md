@@ -1,1 +1,1 @@
-# truenas_custom_apps
+# Truenas Custom Apps Collection
